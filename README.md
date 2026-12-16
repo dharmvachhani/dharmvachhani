@@ -1,4 +1,3 @@
-[README (1).md](https://github.com/user-attachments/files/36464487/README.1.md)
 <h1 align="center">Hi there 👋, I'm Dharm Vachhani</h1>
 <h3 align="center">Software Engineer | Product Builder | AI Infrastructure | AWS Certified</h3>
 
