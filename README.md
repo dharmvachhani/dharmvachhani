@@ -1,15 +1,14 @@
 <h1 align="center">Hi there 👋, I'm Dharm Vachhani</h1>
-<h3 align="center">Software Engineer | Product Builder | AI Infrastructure | AWS Certified</h3>
+<h3 align="center">Software Engineer | AI Engineer | Full-Stack & Backend Engineer | FinTech | AWS Certified | AI-Powered Product Builder | Scalable System Architect </h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=dharmvachhani&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
   <img src="https://img.shields.io/badge/Focus-Backend%20%26%20AI%20Infrastructure-0e75b6?style=flat" alt="Focus" />
 </p>
 <p align="center">
-  <a href="https://dharm.dev"><img src="https://img.shields.io/badge/Portfolio-dharm.dev-2563eb?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/dharmvachhani"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://t.me/dharmvachhani"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="mailto:dharmvachhani256@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+ <a href="https://linkedin.com/in/dharmvachhani"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/dharmvachhani"><img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
+<a href="https://t.me/dharmvachhani"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 </p>
 
 ## About me
@@ -19,8 +18,7 @@ I'm a software engineer based in the UAE, working on fintech systems at Avrioc T
 - Supporting **[Formboost](https://formboost.app)** through backend engineering and technical development.
 - Building **[SetuDB](https://github.com/dharmvachhani/SetuDB)** in public, an independent open-source AI infrastructure project.
 - Experience across fintech, HRTech and SaaS, including Grizzly Force, Randstad and DigitalCards.link.
-- AWS Certified; interested in AI infrastructure, MCP, cloud architecture and DevOps.
-- Recognitions: Employee of the Month and Go the Extra Mile.
+- Currently exploring AI, Agentic Automation, DevOps, and emerging technologies.
 
 ## Projects & contributions
 
@@ -52,27 +50,15 @@ Built with Node.js, TypeScript and Next.js. Licensed under Apache 2.0. [Explore 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="42" height="42"/>
 </p>
 
-## DevOps toolbox
-
-| Tool | Purpose |
-|---|---|
-| [CtrlOps](https://ctrlops.io/) | DevOps tooling and automation |
-| Docker | Containerization |
-| AWS (Lambda, S3, RDS) | Cloud infrastructure and serverless |
-| GitHub Actions | CI/CD pipelines |
-
 ## GitHub stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=dharmvachhani&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com/?user=dharmvachhani&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharmvachhani&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
 
 ## Connect
 
-[Portfolio](https://dharm.dev) · [LinkedIn](https://linkedin.com/in/dharmvachhani) · [Telegram](https://t.me/dharmvachhani) · [Email](mailto:dharmvachhani256@gmail.com)
+[LinkedIn](https://linkedin.com/in/dharmvachhani) · [Telegram](https://t.me/dharmvachhani) · [X](https://x.com/dharmvachhani)
 
 I’m building SetuDB in public. Follow the repository for progress, architecture decisions and development updates. Contributions and feedback are welcome.
