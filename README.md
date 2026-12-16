@@ -1,82 +1,79 @@
-<!-- GitHub Profile README -->
-
+[README (1).md](https://github.com/user-attachments/files/36464487/README.1.md)
 <h1 align="center">Hi there 👋, I'm Dharm Vachhani</h1>
-<h3 align="center">Backend Developer | Node.js | AWS | TypeScript | MySQL | REST & GraphQL APIs</h3>
+<h3 align="center">Software Engineer | Product Builder | AI Infrastructure | AWS Certified</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dharmvachhani&label=Profile%20views&color=0e75b6&style=flat" alt="dharmvachhani" />
-  <img src="https://img.shields.io/badge/Focus-Backend%20%26%20Cloud-0e75b6?style=flat&logo=nodedotjs&logoColor=white" alt="focus" />
-  <img src="https://img.shields.io/badge/Status-Building%20FormBoost-brightgreen?style=flat" alt="status" />
+  <img src="https://komarev.com/ghpvc/?username=dharmvachhani&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Focus-Backend%20%26%20AI%20Infrastructure-0e75b6?style=flat" alt="Focus" />
 </p>
-
 <p align="center">
-  <a href="https://linkedin.com/in/dharmvachhani" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://t.me/dharmvachhani" target="_blank"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-  <a href="mailto:dharmvachhani256@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://dharm.dev"><img src="https://img.shields.io/badge/Portfolio-dharm.dev-2563eb?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/dharmvachhani"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://t.me/dharmvachhani"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:dharmvachhani256@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<br/>
+## About me
 
-## 🚀 About Me
+I'm a software engineer based in the UAE, working on fintech systems at Avrioc Technologies (Comera Pay). I build backend systems, developer tools and SaaS products with a focus on security, scalability and reliability.
 
-- 🔭 Currently working on **[FormBoost](https://formboost.app)** — a multi-tenant SaaS form submission platform
-- 👨‍💻 Experience across **fintech** (Comera Pay), **HRTech** (Grizzly Force), and **SaaS** (DigitalCards.link)
-- 🌐 Backend-focused: **Node.js**, **TypeScript**, **MySQL**, **AWS**, **REST**, **GraphQL**, **Serverless**, **CI/CD**
-- 🌱 Currently exploring **Blockchain**, **AI**, and **DevOps pipelines**
-- 🏆 Recognitions: *Employee of the Month*, *Go the Extra Mile*
-- ⚡ Fun fact: I like automating the boring parts so I can focus on the interesting bugs
+- Supporting **[Formboost](https://formboost.app)** through backend engineering and technical development.
+- Building **[SetuDB](https://github.com/dharmvachhani/SetuDB)** in public, an independent open-source AI infrastructure project.
+- Experience across fintech, HRTech and SaaS, including Grizzly Force, Randstad and DigitalCards.link.
+- AWS Certified; interested in AI infrastructure, MCP, cloud architecture and DevOps.
+- Recognitions: Employee of the Month and Go the Extra Mile.
 
-<br/>
+## Projects & contributions
 
-## 🛠️ Tech Stack
+| Project | Description | Status |
+|---|---|---|
+| [SetuDB](https://github.com/dharmvachhani/SetuDB) | Open-source, self-hosted AI database gateway designed for governed access through MCP and REST, with business context and privacy controls. | Building in public · Early development |
+| [Formboost](https://formboost.app) | Developer-first form backend. One endpoint for submissions, spam protection, notifications, integrations and analytics. | Live · Technical contributor |
+
+### SetuDB: Your database. Your AI. Your rules.
+
+SetuDB aims to give database owners control over what AI clients can access. Its roadmap includes schema discovery, read-only SQL validation, table and column policies, PII safeguards and scoped client access. The current repository is an early development scaffold; it is not ready for production data.
+
+Built with Node.js, TypeScript and Next.js. Licensed under Apache 2.0. [Explore the repository and roadmap](https://github.com/dharmvachhani/SetuDB).
+
+## Tech stack
 
 <p align="left">
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="42" height="42"/></a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="42" height="42"/></a>
-  <a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" width="42" height="42"/></a>
-  <a href="https://sequelize.org/" target="_blank" rel="noreferrer"><img src="https://avatars.githubusercontent.com/u/3591786?s=200&v=4" alt="Sequelize" width="42" height="42"/></a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="42" height="42"/></a>
-  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" width="42" height="42"/></a>
-  <a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" alt="GraphQL" width="42" height="42"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="42" height="42"/></a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="42" height="42"/></a>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" alt="NestJS" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" alt="GraphQL" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="42" height="42"/>
 </p>
 
-<br/>
-
-## ⚙️ DevOps Toolbox
-
-Tools I rely on for CI/CD, infra, and shipping reliably:
+## DevOps toolbox
 
 | Tool | Purpose |
 |---|---|
-| **[CtrlOps](https://ctrlops.io/)** | DevOps tooling & automation |
-| **Docker** | Containerization |
-| **AWS (Lambda, S3, RDS)** | Cloud infrastructure & serverless |
-| **GitHub Actions** | CI/CD pipelines |
+| [CtrlOps](https://ctrlops.io/) | DevOps tooling and automation |
+| Docker | Containerization |
+| AWS (Lambda, S3, RDS) | Cloud infrastructure and serverless |
+| GitHub Actions | CI/CD pipelines |
 
-<br/>
-
-## 📊 GitHub Stats
+## GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dharmvachhani&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=dharmvachhani&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dharmvachhani&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=dharmvachhani&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharmvachhani&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharmvachhani&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
-<br/>
+## Connect
 
-## 🌍 Connect with Me
+[Portfolio](https://dharm.dev) · [LinkedIn](https://linkedin.com/in/dharmvachhani) · [Telegram](https://t.me/dharmvachhani) · [Email](mailto:dharmvachhani256@gmail.com)
 
-- 💼 LinkedIn: [linkedin.com/in/dharmvachhani](https://linkedin.com/in/dharmvachhani)
-- 💬 Telegram: [@dharmvachhani](https://t.me/dharmvachhani)
-- ✉️ Email: dharmvachhani256@gmail.com
-- 🚀 FormBoost: [formboost.app](https://formboost.app)
-
-<br/>
-
-<p align="center">⭐️ Star your favorite repositories and follow me for updates!</p>
+I’m building SetuDB in public. Follow the repository for progress, architecture decisions and development updates. Contributions and feedback are welcome.
